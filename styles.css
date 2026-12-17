@@ -90,3 +90,34 @@ h1 em, h2 em { color: var(--coral); font-family: var(--serif); font-weight: 400;
   .rank-cards .mini-card { width: 40px; height: 56px; font-size: 16px; }
   .rank-cards .mini-card i { font-size: 12px; }
 }
+
+:root {
+  --font-title: 'Manrope', Arial, sans-serif;
+  --font-subtitle: 'Manrope', Arial, sans-serif;
+  --font-body: 'Manrope', Arial, sans-serif;
+  --size-title: clamp(42px, 5.3vw, 72px);
+  --size-subtitle: 18px;
+  --size-body: 14px;
+}
+
+body { font-family: var(--font-body); font-size: var(--size-body); }
+h1, h2 { font-family: var(--font-title); font-size: var(--size-title); }
+h1 em, h2 em { font-family: var(--font-title); font-weight: 600; }
+h3, .section-summary { font-family: var(--font-subtitle); font-size: var(--size-subtitle); font-weight: 600; }
+.hero-lead, .step-card p, .rank-name p, .action-card p, .blinds-copy p, .rules-list li, .wide-list, .callout, .placeholder-inner > p:not(.eyebrow) { font-family: var(--font-body); font-size: var(--size-body); }
+.step-card h3, .rank-name h3, .action-card h3, .blinds-copy h3 { font-family: var(--font-subtitle); font-size: var(--size-subtitle); }
+.final-note p, .intro-strip p, .blinds-copy p:last-child { font-family: var(--font-body); font-size: var(--size-body); }
+
+@media (max-width: 860px) {
+  .main-nav { position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; z-index: 1000; transform: none !important; -webkit-backdrop-filter: blur(14px); }
+}
+
+@media (min-width: 861px) {
+  .main-nav { position: fixed; top: 17px; left: 50%; z-index: 1000; transform: translateX(-50%); }
+}
+
+@media (max-width: 560px) {
+  .rank-cards { gap: 5px; }
+  .rank-cards .mini-card { width: 42px; height: 59px; padding: 7px 5px; font-size: 17px; }
+  .rank-cards .mini-card i { font-size: 13px; }
+}
