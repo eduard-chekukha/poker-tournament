@@ -161,3 +161,11 @@ h3, .section-summary { font-family: var(--font-subtitle); font-size: var(--size-
   .ranking-section .rank-item { grid-template-columns: minmax(0, 1fr); }
   .ranking-section .rank-cards { grid-column: 1; }
 }
+
+/* Keep the deal steps as wide cards stacked vertically. */
+.steps-grid { grid-template-columns: 1fr; }
+
+@media (max-width: 560px) {
+  .row-visual { overflow-x: hidden; }
+  .row-visual .mini-card { width: calc((100% - 16px) / 5); height: auto; aspect-ratio: 240 / 336; flex: 0 0 calc((100% - 16px) / 5); }
+}
