@@ -121,3 +121,31 @@ h3, .section-summary { font-family: var(--font-subtitle); font-size: var(--size-
   .rank-cards .mini-card { width: 42px; height: 59px; padding: 7px 5px; font-size: 17px; }
   .rank-cards .mini-card i { font-size: 13px; }
 }
+
+.playing-card, .mini-card { padding: 0; overflow: hidden; background: transparent; box-shadow: none; line-height: 0; }
+.playing-card img, .mini-card img { width: 100%; height: 100%; display: block; }
+
+.ranking-section .rank-item { min-height: 0; grid-template-columns: 55px minmax(0, 1fr); align-items: start; padding: 24px 10px 24px 0; }
+.ranking-section .rank-name { display: block; }
+.ranking-section .rank-cards { grid-column: 2; justify-content: flex-start; flex-wrap: wrap; gap: 8px; max-width: 680px; margin-top: 20px; }
+.ranking-section .rank-cards .mini-card { width: 130px; height: 180px; padding: 0; font-size: 22px; }
+.ranking-section .rank-cards .mini-card i { font-size: 16px; }
+
+@media (max-width: 560px) {
+  .ranking-section .rank-item { grid-template-columns: 28px minmax(0, 1fr); padding: 18px 0; }
+  .ranking-section .rank-cards { max-width: 215px; gap: 5px; margin-top: 15px; }
+  .ranking-section .rank-cards .mini-card { width: 105px; height: 148px; }
+  .ranking-section .rank-cards .mini-card i { font-size: 13px; }
+}
+
+.ranking-section .rank-cards { max-width: 700px; flex-wrap: nowrap; overflow-x: visible; }
+.ranking-section .rank-cards .mini-card { flex: 0 0 130px; }
+
+@media (max-width: 1199px) {
+  .ranking-section .rank-cards { max-width: 100%; overflow-x: auto; padding-bottom: 8px; }
+}
+
+@media (max-width: 560px) {
+  .ranking-section .rank-cards { max-width: 100%; }
+  .ranking-section .rank-cards .mini-card { flex-basis: 105px; }
+}
