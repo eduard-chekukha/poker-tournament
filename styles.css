@@ -149,3 +149,15 @@ h3, .section-summary { font-family: var(--font-subtitle); font-size: var(--size-
   .ranking-section .rank-cards { max-width: 100%; }
   .ranking-section .rank-cards .mini-card { flex-basis: 105px; }
 }
+
+.step-number, .rank-number, .placeholder-section .eyebrow span { display: none; }
+.ranking-section .rank-item { grid-template-columns: minmax(0, 1fr); }
+.ranking-section .rank-cards { grid-column: 1; }
+.step-visual { width: 100%; overflow-x: auto; overflow-y: hidden; padding-bottom: 6px; }
+.private-visual { overflow: hidden; }
+.step-visual .mini-card { width: 70px; height: 100px; flex: 0 0 70px; }
+
+@media (max-width: 560px) {
+  .ranking-section .rank-item { grid-template-columns: minmax(0, 1fr); }
+  .ranking-section .rank-cards { grid-column: 1; }
+}
