@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Сравнение формул блайндов</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.45 system-ui, sans-serif; color: #17231d; background: #f5f1e8; }
+    body { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    h1 { margin-top: 0; }
+    .formula { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .chart-wrap { overflow-x: auto; background: #fffdf8; border: 1px solid #d6cec0; border-radius: 12px; padding: 12px; }
+    svg { display: block; min-width: 760px; width: 100%; height: auto; }
+    table { border-collapse: collapse; width: 100%; margin-top: 24px; background: #fffdf8; }
+    th, td { border: 1px solid #d6cec0; padding: 5px 7px; text-align: right; }
+    th { background: #e8dfd1; position: sticky; top: 0; }
+    th:first-child, td:first-child { text-align: center; }
+    .note { color: #526057; }
+  </style>
+</head>
+<body>
+  <h1>Сравнение формул блайндов</h1>
+  <p class="note">График показывает малый блайнд (SB) для раздач 1–32. Большой блайнд (BB) равен SB × 2.</p>
+  <div class="chart-wrap">
+    <svg viewBox="0 0 1100 580" role="img" aria-label="График сравнения четырёх формул блайндов">
+      <g stroke="#ddd5c8" stroke-width="1">
+        <line x1="64" y1="522" x2="1072" y2="522"/><line x1="64" y1="477.82" x2="1072" y2="477.82"/>
+        <line x1="64" y1="433.64" x2="1072" y2="433.64"/><line x1="64" y1="389.45" x2="1072" y2="389.45"/>
+        <line x1="64" y1="345.27" x2="1072" y2="345.27"/><line x1="64" y1="301.09" x2="1072" y2="301.09"/>
+        <line x1="64" y1="256.91" x2="1072" y2="256.91"/><line x1="64" y1="212.73" x2="1072" y2="212.73"/>
+        <line x1="64" y1="168.55" x2="1072" y2="168.55"/><line x1="64" y1="124.36" x2="1072" y2="124.36"/>
+        <line x1="64" y1="80.18" x2="1072" y2="80.18"/><line x1="64" y1="36" x2="1072" y2="36"/>
+      </g>
+      <g fill="#526057" font-size="14" text-anchor="end">
+        <text x="52" y="527">0</text><text x="52" y="482.82">2</text><text x="52" y="438.64">4</text>
+        <text x="52" y="394.45">6</text><text x="52" y="350.27">8</text><text x="52" y="306.09">10</text>
+        <text x="52" y="261.91">12</text><text x="52" y="217.73">14</text><text x="52" y="173.55">16</text>
+        <text x="52" y="129.36">18</text><text x="52" y="85.18">20</text><text x="52" y="41">22</text>
+      </g>
+      <line x1="64" y1="36" x2="64" y2="522" stroke="#526057" stroke-width="1.5"/>
+      <line x1="64" y1="522" x2="1072" y2="522" stroke="#526057" stroke-width="1.5"/>
+      <g fill="#526057" font-size="14" text-anchor="middle">
+        <text x="64" y="549">1</text><text x="161.55" y="549">4</text><text x="291.61" y="549">8</text>
+        <text x="421.68" y="549">12</text><text x="551.74" y="549">16</text><text x="681.81" y="549">20</text>
+        <text x="811.87" y="549">24</text><text x="941.94" y="549">28</text><text x="1072" y="549">32</text>
+      </g>
+      <polyline points="64,477.82 96.52,455.73 129.03,433.64 161.55,433.64 194.06,455.73 226.58,455.73 259.10,433.64 291.61,389.45 324.13,345.27 356.65,323.18 389.16,323.18 421.68,345.27 454.19,389.45 486.71,411.55 519.23,389.45 551.74,301.09 584.26,234.82 616.77,190.64 649.29,212.73 681.81,256.91 714.32,345.27 746.84,367.36 779.35,323.18 811.87,212.73 844.39,124.36 876.90,58.09 909.42,80.18 941.94,168.55 974.45,279 1006.97,323.18 1039.48,256.91 1072,124.36" fill="none" stroke="#b23a48" stroke-width="3" stroke-linejoin="round"/>
+      <polyline points="64,477.82 96.52,455.73 129.03,455.73 161.55,433.64 194.06,433.64 226.58,433.64 259.10,433.64 291.61,389.45 324.13,367.36 356.65,345.27 389.16,345.27 421.68,345.27 454.19,367.36 486.71,367.36 519.23,345.27 551.74,301.09 584.26,256.91 616.77,234.82 649.29,234.82 681.81,256.91 714.32,301.09 746.84,301.09 779.35,279 811.87,212.73 844.39,168.55 876.90,124.36 909.42,146.45 941.94,168.55 974.45,234.82 1006.97,234.82 1039.48,212.73 1072,124.36" fill="none" stroke="#167d8d" stroke-width="3" stroke-linejoin="round"/>
+      <polyline points="64,455.73 96.52,411.55 129.03,433.64 161.55,433.64 194.06,455.73 226.58,455.73 259.10,433.64 291.61,389.45 324.13,367.36 356.65,323.18 389.16,345.27 421.68,345.27 454.19,367.36 486.71,367.36 519.23,345.27 551.74,301.09 584.26,279 616.77,234.82 649.29,256.91 681.81,256.91 714.32,279 746.84,279 779.35,256.91 811.87,212.73 844.39,190.64 876.90,146.45 909.42,168.55 941.94,168.55 974.45,190.64 1006.97,190.64 1039.48,168.55 1072,124.36" fill="none" stroke="#2f6f3e" stroke-width="3" stroke-linejoin="round"/>
+      <polyline points="64,477.82 96.52,455.73 129.03,455.73 161.55,433.64 194.06,433.64 226.58,433.64 259.10,411.55 291.61,389.45 324.13,389.45 356.65,367.36 389.16,367.36 421.68,345.27 454.19,367.36 486.71,345.27 519.23,345.27 551.74,301.09 584.26,279 616.77,256.91 649.29,256.91 681.81,256.91 714.32,279 746.84,279 779.35,256.91 811.87,212.73 844.39,190.64 876.90,168.55 909.42,168.55 941.94,168.55 974.45,190.64 1006.97,190.64 1039.48,168.55 1072,124.36" fill="none" stroke="#8057a6" stroke-width="3" stroke-linejoin="round"/>
+      <g font-size="14" fill="#17231d">
+        <line x1="64" y1="16" x2="88" y2="16" stroke="#b23a48" stroke-width="4"/><text x="96" y="21">Исходная</text>
+        <line x1="309" y1="16" x2="333" y2="16" stroke="#167d8d" stroke-width="4"/><text x="341" y="21">Амплитуда 1/2</text>
+        <line x1="554" y1="16" x2="578" y2="16" stroke="#2f6f3e" stroke-width="4"/><text x="586" y="21">Постоянная амплитуда</text>
+        <line x1="799" y1="16" x2="823" y2="16" stroke="#8057a6" stroke-width="4"/><text x="831" y="21">Амплитуда 1/4</text>
+      </g>
+      <text x="568" y="572" text-anchor="middle" fill="#17231d" font-size="15">Номер раздачи</text>
+      <text x="16" y="279" transform="rotate(-90 16 279)" text-anchor="middle" fill="#17231d" font-size="15">SB</text>
+    </svg>
+  </div>
+  <p><strong style="color:#b23a48">Исходная:</strong> <span class="formula">floor(2 + n/2 + n/4 × sin(πn/4))</span></p>
+  <p><strong style="color:#167d8d">Амплитуда 1/2:</strong> <span class="formula">floor(2 + n/2 + n/8 × sin(πn/4))</span></p>
+  <p><strong style="color:#2f6f3e">Постоянная амплитуда:</strong> <span class="formula">floor(2 + n/2 + 2 × sin(πn/4))</span></p>
+  <p><strong style="color:#8057a6">Амплитуда 1/4:</strong> <span class="formula">floor(2 + n/2 + n/16 × sin(πn/4))</span></p>
+  <table>
+    <thead><tr><th>n</th><th>Исходная</th><th>Амплитуда 1/2</th><th>Постоянная амплитуда</th><th>Амплитуда 1/4</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>2</td><td>2</td><td>3</td><td>2</td></tr><tr><td>2</td><td>3</td><td>3</td><td>5</td><td>3</td></tr><tr><td>3</td><td>4</td><td>3</td><td>4</td><td>3</td></tr><tr><td>4</td><td>4</td><td>4</td><td>4</td><td>4</td></tr>
+      <tr><td>5</td><td>3</td><td>4</td><td>3</td><td>4</td></tr><tr><td>6</td><td>3</td><td>4</td><td>3</td><td>4</td></tr><tr><td>7</td><td>4</td><td>4</td><td>4</td><td>5</td></tr><tr><td>8</td><td>6</td><td>6</td><td>6</td><td>6</td></tr>
+      <tr><td>9</td><td>8</td><td>7</td><td>7</td><td>6</td></tr><tr><td>10</td><td>9</td><td>8</td><td>9</td><td>7</td></tr><tr><td>11</td><td>9</td><td>8</td><td>8</td><td>7</td></tr><tr><td>12</td><td>8</td><td>8</td><td>8</td><td>8</td></tr>
+      <tr><td>13</td><td>6</td><td>7</td><td>7</td><td>7</td></tr><tr><td>14</td><td>5</td><td>7</td><td>7</td><td>8</td></tr><tr><td>15</td><td>6</td><td>8</td><td>8</td><td>8</td></tr><tr><td>16</td><td>10</td><td>10</td><td>10</td><td>10</td></tr>
+      <tr><td>17</td><td>13</td><td>12</td><td>11</td><td>11</td></tr><tr><td>18</td><td>15</td><td>13</td><td>13</td><td>12</td></tr><tr><td>19</td><td>14</td><td>13</td><td>12</td><td>12</td></tr><tr><td>20</td><td>12</td><td>12</td><td>12</td><td>12</td></tr>
+      <tr><td>21</td><td>8</td><td>10</td><td>11</td><td>11</td></tr><tr><td>22</td><td>7</td><td>10</td><td>11</td><td>11</td></tr><tr><td>23</td><td>9</td><td>11</td><td>12</td><td>12</td></tr><tr><td>24</td><td>14</td><td>14</td><td>14</td><td>14</td></tr>
+      <tr><td>25</td><td>18</td><td>16</td><td>15</td><td>15</td></tr><tr><td>26</td><td>21</td><td>18</td><td>17</td><td>16</td></tr><tr><td>27</td><td>20</td><td>17</td><td>16</td><td>16</td></tr><tr><td>28</td><td>16</td><td>16</td><td>16</td><td>16</td></tr>
+      <tr><td>29</td><td>11</td><td>13</td><td>15</td><td>15</td></tr><tr><td>30</td><td>9</td><td>13</td><td>15</td><td>15</td></tr><tr><td>31</td><td>12</td><td>14</td><td>16</td><td>16</td></tr><tr><td>32</td><td>18</td><td>18</td><td>18</td><td>18</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

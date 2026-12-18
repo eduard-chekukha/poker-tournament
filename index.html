@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#101513" />
+    <meta name="theme-color" content="#1a352d" />
     <meta name="description" content="Инструкция для игроков: как играть в покер" />
     <title>Инструкция для игроков: как играть в покер</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -131,9 +131,292 @@
           </div>
         </div>
       </section>
-      <section class="guide-section placeholder-section" id="tournament" data-panel hidden><div class="placeholder-inner page-width"><span class="placeholder-icon">♦</span><p class="eyebrow"><span>3</span> Турнир</p><h1>Турнир</h1><p>Раздел находится в разработке.</p><button class="back-button" type="button" data-section="rules">← Правила</button></div></section>
+      <section class="guide-section tournament-section" id="tournament" data-panel hidden>
+        <header class="tournament-hero page-width">
+          <div class="tournament-hero-copy">
+            <p class="eyebrow"><span>3</span> Турнир</p>
+            <h1>ПРАВИЛА ПРОВЕДЕНИЯ<br /><em>ПОКЕРНОГО ТУРНИРА</em></h1>
+          </div>
+          <div class="tournament-hero-art" aria-hidden="true">
+            <div class="tournament-hero-ring"></div>
+            <div class="tournament-hero-chip chip-gold">12</div>
+            <div class="tournament-hero-chip chip-coral">6</div>
+            <div class="tournament-hero-chip chip-cream">2</div>
+            <span class="tournament-hero-suit">♠</span>
+          </div>
+        </header>
+
+        <section class="page-width tournament-overview">
+          <h2>Структура турнира</h2>
+          <div class="tournament-flow">
+            <article class="tournament-flow-card tournament-flow-card-green">
+              <span class="tournament-card-label">01</span>
+              <h3>Этап 1 — накопление фишек в сейфах:</h3>
+              <p>12 игроков → 3 группы по 4 человека → по 2 игрока проходят из каждой группы → 6 игроков.</p>
+            </article>
+            <article class="tournament-flow-card tournament-flow-card-coral">
+              <span class="tournament-card-label">02</span>
+              <h3>Этап 2 — полуфинал с волнообразными блайндами:</h3>
+              <p>6 игроков → 2 группы по 3 человека → по 1 игроку проходит из каждой группы → 2 игрока.</p>
+            </article>
+            <article class="tournament-flow-card">
+              <span class="tournament-card-label">03</span>
+              <h3>Этап 3 — финал:</h3>
+              <p>2 игрока → 1 победитель.</p>
+            </article>
+          </div>
+        </section>
+
+        <div class="page-width tournament-content">
+          <section class="tournament-stage tournament-stage-green">
+            <div class="tournament-stage-heading">
+              <span class="tournament-stage-number">01</span>
+              <h2>ЭТАП 1. НАКОПЛЕНИЕ ФИШЕК В ЛИЧНЫХ СЕЙФАХ</h2>
+            </div>
+
+            <article class="tournament-block">
+              <h3>1.1. Формат этапа</h3>
+              <ul>
+                <li>Участвуют 12 игроков.</li>
+                <li>Игроки делятся на 3 группы по 4 человека.</li>
+                <li>Каждый игрок получает стартовый стек в размере 40 фишек.</li>
+                <li>Малый блайнд: 1.</li>
+                <li>Большой блайнд: 2.</li>
+                <li>Каждая группа играет ровно 12 раздач.</li>
+              </ul>
+              <p>После завершения группы два игрока с наибольшим количеством фишек в личных сейфах проходят во второй этап, остальные выбывают.</p>
+            </article>
+
+            <article class="tournament-block">
+              <h3>1.2. Игровой стек и личный сейф</h3>
+              <p>У каждого игрока есть два отдельных запаса фишек:</p>
+              <ol>
+                <li>Игровой стек — используется для участия в раздачах.</li>
+                <li>Личный сейф — защищённый запас фишек, который нельзя использовать в игре.</li>
+              </ol>
+              <p>Фишки, помещённые в сейф:</p>
+              <ul>
+                <li>Не могут быть возвращены в игровой стек.</li>
+                <li>Не участвуют в дальнейших раздачах.</li>
+                <li>Сохраняются до конца первого этапа.</li>
+                <li>Учитываются исключительно при определении проходящих игроков.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>1.3. Правила пополнения сейфа</h3>
+              <p>После завершения каждой раздачи победитель переводит в личный сейф часть выигранных фишек.</p>
+              <p>Правила перевода:</p>
+              <ul>
+                <li>В сейф переводятся только собственные поставленные фишки победителя.</li>
+                <li>Фишки, полученные от других игроков, не переводятся в сейф.</li>
+                <li>Блайнды учитываются как собственные поставленные фишки.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>1.4. Выбывание игроков</h3>
+              <p>Если игрок теряет весь игровой стек, он выбывает из дальнейших раздач группы. При этом фишки в личном сейфе сохраняются.</p>
+            </article>
+
+            <article class="tournament-block">
+              <h3>1.5. Определение проходящих игроков</h3>
+              <p>После завершения 12 раздач:</p>
+              <ol>
+                <li>Подсчитывается количество фишек в личном сейфе каждого игрока.</li>
+                <li>Игроки ранжируются исключительно по количеству фишек в сейфе.</li>
+                <li>Два игрока с наибольшим количеством фишек в сейфе проходят во второй этап.</li>
+              </ol>
+              <p>Если количество фишек в сейфе одинаковое на проходном месте, проводится дополнительная раздача между претендентами с равными временными стеками.</p>
+            </article>
+          </section>
+
+          <section class="tournament-stage tournament-stage-coral">
+            <div class="tournament-stage-heading">
+              <span class="tournament-stage-number">02</span>
+              <h2>ЭТАП 2. ПОЛУФИНАЛ — ВОЛНООБРАЗНЫЕ БЛАЙНДЫ</h2>
+            </div>
+
+            <article class="tournament-block">
+              <h3>2.1. Формат этапа</h3>
+              <ul>
+                <li>Участвуют 6 игроков.</li>
+                <li>Игроки делятся на 2 группы по 3 человека.</li>
+                <li>Каждый игрок получает стартовый стек в размере 160 фишек.</li>
+                <li>Блайнды изменяются по формуле.</li>
+                <li>Игра в группе продолжается до тех пор, пока не останется один победитель.</li>
+              </ul>
+              <p>Победитель каждой группы проходит в финал.</p>
+            </article>
+
+            <article class="tournament-block tournament-formula-block">
+              <h3>2.2. Формула малого блайнда</h3>
+              <p>Малый блайнд рассчитывается автоматически по номеру текущей раздачи.</p>
+              <p>Формула:</p>
+              <p class="tournament-formula">SB(n) = floor(2 + n/2 + n/4 × sin(π × n/4))</p>
+              <p>Где:</p>
+              <ul>
+                <li>n — номер текущей раздачи внутри группы, начиная с 1;</li>
+                <li>SB(n) — малый блайнд;</li>
+                <li>floor — округление результата вниз до целого числа;</li>
+                <li>sin — функция синуса;</li>
+                <li>π — число Пи.</li>
+              </ul>
+              <p>Большой блайнд всегда равен удвоенному малому:</p>
+              <p class="tournament-formula">BB(n) = 2 × SB(n)</p>
+              <h4>Пример расчёта</h4>
+              <p>Для 1-й раздачи:</p>
+              <p class="tournament-formula">SB(1) = floor(2 + 1/2 + 1/4 × sin(π/4))</p>
+              <p class="tournament-formula">SB(1) = 2</p>
+              <p class="tournament-formula">BB(1) = 4</p>
+              <p>Для 2-й раздачи:</p>
+              <p class="tournament-formula">SB(2) = floor(2 + 2/2 + 2/4 × sin(π/2))</p>
+              <p class="tournament-formula">SB(2) = 3</p>
+              <p class="tournament-formula">BB(2) = 6</p>
+              <p>Для 3-й раздачи:</p>
+              <p class="tournament-formula">SB(3) = 4</p>
+              <p class="tournament-formula">BB(3) = 8</p>
+              <p>Формула создаёт волнообразное изменение блайндов: они постепенно растут, временно снижаются, а затем продолжают увеличиваться.</p>
+            </article>
+
+            <article class="tournament-block">
+              <h3>2.3. Правила недостатка фишек</h3>
+              <p>Если игроку не хватает фишек для оплаты малого или большого блайнда:</p>
+              <ul>
+                <li>Игрок ставит весь оставшийся стек.</li>
+                <li>Ставка считается All-In.</li>
+                <li>Дополнительные фишки не выдаются.</li>
+                <li>При выигрыше игрок получает соответствующую часть банка.</li>
+                <li>При проигрыше игрок выбывает.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>2.4. Определение финалистов</h3>
+              <p>Каждая группа играет до тех пор, пока не останется один игрок.</p>
+              <p>Победитель группы проходит в третий этап.</p>
+              <p>Итог второго этапа: 2 финалиста.</p>
+            </article>
+          </section>
+
+          <section class="tournament-stage tournament-stage-gold">
+            <div class="tournament-stage-heading">
+              <span class="tournament-stage-number">03</span>
+              <h2>ЭТАП 3. ФИНАЛ</h2>
+            </div>
+
+            <article class="tournament-block">
+              <h3>3.1. Формат этапа</h3>
+              <ul>
+                <li>Участвуют 2 игрока.</li>
+                <li>Каждый игрок получает стартовый стек в размере 250 фишек.</li>
+                <li>Блайнды только увеличиваются.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>3.2. Начальные блайнды</h3>
+              <p>Начальные значения:</p>
+              <ul>
+                <li>Малый блайнд: 5.</li>
+                <li>Большой блайнд: 10.</li>
+              </ul>
+              <p>Последовательность уровней блайндов:</p>
+              <p class="tournament-levels">5/10 → 10/20 → 15/30 → 20/40 → 30/60 → 40/80 → 60/120 → 80/160 → 120/240 → 160/320 → 240/480.</p>
+              <p>Каждый уровень действует ровно 4 раздачи. После завершения 4-й раздачи организатор переводит игру на следующий уровень последовательности. Если финал завершается раньше, дальнейшее повышение блайндов не проводится.</p>
+            </article>
+
+            <article class="tournament-block">
+              <h3>3.3. Определение победителя</h3>
+              <p>Финал продолжается до тех пор, пока один из игроков не потеряет все фишки.</p>
+              <p>Игрок, сохранивший фишки, становится единственным победителем турнира.</p>
+            </article>
+          </section>
+
+          <section class="tournament-stage tournament-stage-dark">
+            <div class="tournament-stage-heading">
+              <span class="tournament-stage-number">00</span>
+              <h2>ОБЩИЕ ПРАВИЛА</h2>
+            </div>
+
+            <article class="tournament-block">
+              <h3>0. Дилер и порядок позиций</h3>
+              <ul>
+                <li>На всех трёх этапах единственным дилером является организатор турнира.</li>
+                <li>Организатор не участвует в игре, не получает карты, не имеет игрового стека, не делает ставок и не претендует на банк.</li>
+                <li>Организатор раздаёт карты, объявляет номер текущей раздачи, размеры блайндов и контролирует соблюдение правил.</li>
+                <li>Дилерская позиция не передаётся игрокам и не используется как дополнительное игровое преимущество.</li>
+                <li>Перед началом каждой группы организатор объявляет, кто первым ставит малый и большой блайнды.</li>
+                <li>После каждой завершённой раздачи малый блайнд переходит к следующему активному игроку по часовой стрелке, а большой блайнд — к следующему активному игроку после малого блайнда.</li>
+                <li>Если игрок выбыл, при следующей раздаче его место пропускается при определении позиций блайндов.</li>
+                <li>До флопа первым действует активный игрок по часовой стрелке после большого блайнда.</li>
+                <li>После флопа первым действует активный игрок по часовой стрелке после малого блайнда.</li>
+                <li>Если в раздаче остаётся только один игрок, он получает банк; раздача считается завершённой.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>1. Правила ставок</h3>
+              <ul>
+                <li>Игрок может поставить любое количество фишек в пределах своего игрового стека.</li>
+                <li>Игрок не может ставить больше фишек, чем у него есть.</li>
+                <li>При недостатке фишек допускается All-In.</li>
+                <li>Побочные банки формируются по стандартным правилам покера.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>2. Правила поведения</h3>
+              <ul>
+                <li>Игрок обязан действовать в свою очередь.</li>
+                <li>Запрещается раскрывать карты другим игрокам во время раздачи.</li>
+                <li>Запрещается вмешиваться в игру других участников.</li>
+                <li>Решения игрока после объявления ставки считаются окончательными.</li>
+                <li>В спорных ситуациях решение принимает организатор турнира.</li>
+              </ul>
+            </article>
+
+            <article class="tournament-block">
+              <h3>3. Время на принятие решения</h3>
+              <p>Рекомендуемое время на принятие решения — 15–20 секунд.</p>
+              <p>Организатор может предупреждать игроков о затягивании игры.</p>
+            </article>
+
+            <article class="tournament-block">
+              <h3>4. Переход между этапами</h3>
+              <p>После завершения каждого этапа:</p>
+              <ul>
+                <li>Подсчитываются результаты.</li>
+                <li>Определяются проходящие игроки.</li>
+                <li>Игровые стеки предыдущего этапа сбрасываются.</li>
+                <li>Участники получают новые стартовые стеки следующего этапа.</li>
+                <li>Фишки личных сейфов первого этапа не переносятся дальше.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="tournament-summary">
+            <div class="tournament-stage-heading">
+              <span class="tournament-stage-number">∎</span>
+              <h2>ИТОГОВАЯ СТРУКТУРА</h2>
+            </div>
+            <article class="tournament-summary-row">
+              <h3>ЭТАП 1 — СЕЙФЫ</h3>
+              <p>12 игроков → 3 группы по 4 человека → 12 раздач на группу → 2 лучших по сейфу из каждой группы → 6 игроков. Стартовый стек: 40 фишек.</p>
+            </article>
+            <article class="tournament-summary-row">
+              <h3>ЭТАП 2 — ПОЛУФИНАЛ</h3>
+              <p>6 игроков → 2 группы по 3 человека → стартовый стек 160 фишек → волнообразные блайнды по формуле → 1 победитель из каждой группы → 2 игрока.</p>
+            </article>
+            <article class="tournament-summary-row">
+              <h3>ЭТАП 3 — ФИНАЛ</h3>
+              <p>2 игрока → Heads-Up → стартовый стек 250 фишек → повышение блайндов каждые 4 раздачи → выбывание одного игрока → 1 победитель турнира.</p>
+            </article>
+            <p class="tournament-summary-final">Итог: один победитель.</p>
+          </section>
+        </div>
+      </section>
     </main>
-    <footer class="site-footer"><div class="page-width footer-inner"><span>Инструкция для игроков: как играть в покер</span><span>♠</span></div></footer>
     <script src="script.js"></script>
   </body>
 </html>

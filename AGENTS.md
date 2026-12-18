@@ -6,6 +6,7 @@
 - Keep the page wiring in `index.html`, visual rules in `styles.css`, and browser behavior in `script.js`; do not introduce a framework or npm setup unless explicitly requested.
 - `docs/big-rules.md` is the source of truth for the main Russian poker-guide text ("Правила"). Preserve its wording instead of paraphrasing or adding marketing copy.
 - `docs/short-rules.md` is the source of truth for the "Шпаргалка" (cheatsheet) text. Preserve its wording instead of paraphrasing or adding marketing copy.
+- `docs/tournament-rules.md` is the source of truth for the Russian tournament section ("Турнир"). Preserve its wording exactly; formatting may change to fit the page, but do not paraphrase, omit, or add explanatory copy.
 
 ## Cross-Platform Updates
 
@@ -31,6 +32,7 @@
 
 - Run `git diff --check` after edits; there are no configured build or test commands.
 - Verify visual changes by opening `index.html` in a browser at desktop and mobile widths, especially navigation placement and SVG card rendering.
+- For the "Турнир" section, verify the long rules page at desktop and mobile widths, including formula wrapping, stage cards, and the fixed bottom navigation on iOS and Android.
 
 ## Git
 
