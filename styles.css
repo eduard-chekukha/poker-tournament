@@ -182,8 +182,9 @@ h3, .section-summary { font-family: var(--font-subtitle); font-size: var(--size-
 .cheatsheet-stages li { padding: 17px 0 17px 48px; position: relative; border-top: 1px solid rgba(243, 240, 233, .18); color: rgba(243, 240, 233, .78); font-size: var(--size-body); }
 .cheatsheet-stages li:last-child { border-bottom: 1px solid rgba(243, 240, 233, .18); }
 .cheatsheet-stages li::before { counter-increment: stage; content: counter(stage, decimal-leading-zero); position: absolute; left: 0; top: 18px; color: var(--yellow); font: 11px 'DM Mono', monospace; }
-.cheatsheet-grid { margin-top: 12px; display: grid; grid-template-columns: 1fr 1.35fr; gap: 12px; align-items: start; }
-.cheatsheet-table-wrap { overflow-x: auto; }
+.cheatsheet-grid { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 12px; align-items: start; }
+.cheatsheet-grid > .cheatsheet-card { min-width: 0; }
+.cheatsheet-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .cheatsheet-card table { width: 100%; border-collapse: collapse; font-size: var(--size-body); }
 .cheatsheet-card th, .cheatsheet-card td { padding: 14px 10px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
 .cheatsheet-card th { color: var(--coral); font: 10px 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
@@ -199,24 +200,24 @@ h3, .section-summary { font-family: var(--font-subtitle); font-size: var(--size-
   .cheatsheet-hero { min-height: 0; padding-top: 78px; padding-bottom: 85px; grid-template-columns: 1fr; gap: 60px; }
   .cheatsheet-art { justify-self: center; width: min(100%, 560px); }
   .cheatsheet-content { padding-top: 78px; padding-bottom: 90px; }
-  .cheatsheet-grid { grid-template-columns: 1fr; }
+  .cheatsheet-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 560px) {
   .cheatsheet-hero { padding-top: 66px; padding-bottom: 70px; gap: 50px; }
   .cheatsheet-hero h1 { font-size: 47px; }
-  .cheatsheet-art { width: 104%; margin-left: -2%; }
+  .cheatsheet-art { width: 100%; margin-left: 0; }
   .cheatsheet-art .playing-card { width: 66px; height: 92px; }
   .cheatsheet-card-left { transform: translate(15px, -7px) rotate(-12deg) !important; }
   .cheatsheet-card-right { transform: translate(-15px, -7px) rotate(12deg) !important; }
   .cheatsheet-content { padding-top: 65px; padding-bottom: 78px; }
   .cheatsheet-card { padding: 25px 17px 28px; }
-  .cheatsheet-card h2 { margin-bottom: 22px; font-size: 33px; }
+  .cheatsheet-card h2 { margin-bottom: 22px; font-size: clamp(27px, 9vw, 33px); }
   .cheatsheet-stages li { padding: 14px 0 14px 37px; }
   .cheatsheet-stages li::before { top: 16px; }
-  .cheatsheet-card th, .cheatsheet-card td { padding: 12px 7px; }
-  .cheatsheet-card table { min-width: 360px; font-size: 13px; }
-  .cheatsheet-combinations table { min-width: 560px; }
+  .cheatsheet-card table { width: 100%; min-width: 0; font-size: 13px; }
+  .cheatsheet-card th, .cheatsheet-card td { padding: 11px 5px; overflow-wrap: break-word; }
+  .cheatsheet-card td:first-child { white-space: nowrap; }
 }
 
 /* Keep the deal steps as wide cards stacked vertically. */

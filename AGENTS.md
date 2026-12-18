@@ -4,7 +4,12 @@
 
 - This is a static single-page site; `index.html` is the entry point and there is no package manager, build system, or automated test configuration in the repository.
 - Keep the page wiring in `index.html`, visual rules in `styles.css`, and browser behavior in `script.js`; do not introduce a framework or npm setup unless explicitly requested.
-- `docs/big-rules.md` is the source of truth for the Russian poker-guide text. Preserve its wording instead of paraphrasing or adding marketing copy.
+- `docs/big-rules.md` is the source of truth for the main Russian poker-guide text ("Правила"). Preserve its wording instead of paraphrasing or adding marketing copy.
+- `docs/short-rules.md` is the source of truth for the "Шпаргалка" (cheatsheet) text. Preserve its wording instead of paraphrasing or adding marketing copy.
+
+## Cross-Platform Updates
+
+- Every page update must be responsive and work in desktop browsers as well as mobile browsers, separately covering iOS and Android, unless the user explicitly specifies a particular platform for the change.
 
 ## Navigation
 
