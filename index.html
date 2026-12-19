@@ -108,24 +108,94 @@
               </div>
             </article>
 
-            <article class="cheatsheet-card cheatsheet-combinations">
-              <h2>3. Комбинации от слабой к сильной</h2>
-              <div class="cheatsheet-table-wrap">
-                <table>
-                  <thead><tr><th>№</th><th>Комбинация</th><th>Что означает</th></tr></thead>
-                  <tbody>
-                    <tr><td>1</td><td>Старшая карта</td><td>Нет комбинации</td></tr>
-                    <tr><td>2</td><td>Пара</td><td>Две одинаковые карты</td></tr>
-                    <tr><td>3</td><td>Две пары</td><td>Две разные пары</td></tr>
-                    <tr><td>4</td><td>Тройка</td><td>Три одинаковые карты</td></tr>
-                    <tr><td>5</td><td>Стрит</td><td>Пять карт подряд</td></tr>
-                    <tr><td>6</td><td>Флеш</td><td>Пять карт одной масти</td></tr>
-                    <tr><td>7</td><td>Фулл-хаус</td><td>Тройка + пара</td></tr>
-                    <tr><td>8</td><td>Каре</td><td>Четыре одинаковые карты</td></tr>
-                    <tr><td>9</td><td>Стрит-флеш</td><td>Пять карт подряд одной масти</td></tr>
-                    <tr><td>10</td><td>Роял-флеш</td><td>10, валет, дама, король, туз одной масти</td></tr>
-                  </tbody>
-                </table>
+            <article class="cheatsheet-card cheatsheet-helper" data-hand-helper>
+              <div class="helper-heading">
+                <div>
+                  <p class="helper-kicker">Быстрый расчёт</p>
+                  <h2>3. Помощник комбинаций</h2>
+                </div>
+                <button class="helper-clear" type="button" data-helper-clear>Очистить</button>
+              </div>
+
+              <div class="helper-layout">
+                <div class="helper-input">
+                  <section class="helper-card-group" aria-labelledby="helper-hand-title">
+                    <div class="helper-group-heading">
+                      <h3 id="helper-hand-title">Мои карты</h3>
+                      <span data-helper-count="hand">0/2</span>
+                    </div>
+                    <div class="helper-slots helper-slots-hand" data-helper-slots="hand">
+                      <button class="helper-slot" type="button" data-helper-slot="hand-0" aria-label="Выбрать первую личную карту"><span>+</span></button>
+                      <button class="helper-slot" type="button" data-helper-slot="hand-1" aria-label="Выбрать вторую личную карту"><span>+</span></button>
+                    </div>
+                  </section>
+
+                  <section class="helper-card-group" aria-labelledby="helper-board-title">
+                    <div class="helper-group-heading">
+                      <h3 id="helper-board-title">Карты на столе</h3>
+                      <span data-helper-count="board">0/5</span>
+                    </div>
+                    <div class="helper-slots" data-helper-slots="board">
+                      <button class="helper-slot" type="button" data-helper-slot="board-0" aria-label="Выбрать первую карту на столе"><span>+</span></button>
+                      <button class="helper-slot" type="button" data-helper-slot="board-1" aria-label="Выбрать вторую карту на столе"><span>+</span></button>
+                      <button class="helper-slot" type="button" data-helper-slot="board-2" aria-label="Выбрать третью карту на столе"><span>+</span></button>
+                      <button class="helper-slot" type="button" data-helper-slot="board-3" aria-label="Выбрать четвёртую карту на столе"><span>+</span></button>
+                      <button class="helper-slot" type="button" data-helper-slot="board-4" aria-label="Выбрать пятую карту на столе"><span>+</span></button>
+                    </div>
+                  </section>
+
+                  <div class="helper-picker-backdrop" data-helper-picker-backdrop hidden></div>
+                  <div class="helper-picker" data-helper-picker hidden role="dialog" aria-modal="true" aria-labelledby="helper-picker-title">
+                    <div class="helper-picker-heading">
+                      <h3 id="helper-picker-title">Выбери карту</h3>
+                      <button class="helper-picker-close" type="button" data-helper-picker-close aria-label="Закрыть выбор карты">×</button>
+                    </div>
+                    <div class="helper-picker-suits" aria-label="Выбрать масть">
+                      <button type="button" data-helper-suit="s" aria-label="Пики" aria-pressed="true">♠</button>
+                      <button type="button" data-helper-suit="h" aria-label="Червы" aria-pressed="false">♥</button>
+                      <button type="button" data-helper-suit="d" aria-label="Бубны" aria-pressed="false">♦</button>
+                      <button type="button" data-helper-suit="c" aria-label="Трефы" aria-pressed="false">♣</button>
+                    </div>
+                    <div class="helper-picker-ranks" aria-label="Выбрать достоинство">
+                      <button type="button" data-helper-rank="A">A</button>
+                      <button type="button" data-helper-rank="K">K</button>
+                      <button type="button" data-helper-rank="Q">Q</button>
+                      <button type="button" data-helper-rank="J">J</button>
+                      <button type="button" data-helper-rank="10">10</button>
+                      <button type="button" data-helper-rank="9">9</button>
+                      <button type="button" data-helper-rank="8">8</button>
+                      <button type="button" data-helper-rank="7">7</button>
+                      <button type="button" data-helper-rank="6">6</button>
+                      <button type="button" data-helper-rank="5">5</button>
+                      <button type="button" data-helper-rank="4">4</button>
+                      <button type="button" data-helper-rank="3">3</button>
+                      <button type="button" data-helper-rank="2">2</button>
+                    </div>
+                    <div class="helper-picker-footer">
+                      <span data-helper-picker-target>Мои карты</span>
+                      <button type="button" data-helper-remove hidden>Убрать карту</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="helper-results" aria-live="polite">
+                  <div class="helper-result-empty" data-helper-empty>
+                    <span class="helper-result-suit" aria-hidden="true">♠</span>
+                    <p>Добавь свои карты и карты стола, чтобы увидеть комбинацию.</p>
+                  </div>
+                  <div class="helper-result-content" data-helper-result hidden>
+                    <p class="helper-result-label">Лучшая комбинация сейчас</p>
+                    <h3 data-helper-best-name></h3>
+                    <p class="helper-result-description" data-helper-best-description></p>
+                    <div class="helper-result-cards" data-helper-best-cards></div>
+
+                    <div class="helper-potential" data-helper-potential hidden>
+                      <p class="helper-result-label">Можно улучшить</p>
+                      <ul data-helper-potential-list></ul>
+                    </div>
+                    <p class="helper-result-note" data-helper-note></p>
+                  </div>
+                </div>
               </div>
             </article>
           </div>
